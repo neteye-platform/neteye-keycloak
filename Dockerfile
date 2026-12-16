@@ -15,7 +15,7 @@
 # no deployment-specific value.
 
 # renovate: datasource=github-releases depName=keycloak/keycloak
-ARG KEYCLOAK_VERSION=26.8.2
+ARG KEYCLOAK_VERSION=26.8.3
 
 # Provider versions. The ARG name must end in _VERSION: the shared Renovate
 # config picks these up through customManagers:dockerfileVersions, which keys off
@@ -47,7 +47,7 @@ RUN curl -fsSL -O \
     https://github.com/neteye-platform/keycloak-oidc-groups-mapper/releases/download/v${OIDC_MAPPER_VERSION}/keycloak-oidc-group-mapper-${OIDC_MAPPER_VERSION}.jar
 
 # --- Final -------------------------------------------------------------------
-FROM quay.io/keycloak/keycloak:26.8.2@sha256:b12c63c23040beff917078db3d32acfefae21383dc96362cd4b47dd7a9e3ec43
+FROM quay.io/keycloak/keycloak:26.8.3@sha256:d4b6ba7b426d96b94d4b47d631d6eaa435c86a4857785491522aec92c51bc222
 
 ARG KEYCLOAK_VERSION
 ARG BCRYPT_VERSION
