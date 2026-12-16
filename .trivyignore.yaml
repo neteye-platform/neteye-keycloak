@@ -1,0 +1,7 @@
+misconfigurations:
+  - id: DS-0026
+    paths:
+      - Dockerfile
+    statement: >-
+      The deployment owns the health probe: health-enabled, the management port
+      and TLS are set at start, and the Keycloak image has no curl.
