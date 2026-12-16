@@ -27,7 +27,7 @@ ARG BCRYPT_VERSION=1.8.0
 # renovate: datasource=github-releases depName=sventorben/keycloak-home-idp-discovery extractVersion=^v(?<version>.*)$
 ARG HOME_IDP_VERSION=26.2.2
 # renovate: datasource=github-releases depName=neteye-platform/keycloak-oidc-groups-mapper extractVersion=^v(?<version>.*)$
-ARG OIDC_MAPPER_VERSION=1.3.8
+ARG OIDC_MAPPER_VERSION=1.4.0
 # renovate: datasource=github-releases depName=neteye-platform/keycloak-login-sync-provider extractVersion=^v(?<version>.*)$
 ARG LOGIN_SYNC_VERSION=0.1.4
 
