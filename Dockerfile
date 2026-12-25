@@ -16,14 +16,14 @@
 # no deployment-specific value.
 
 # renovate: datasource=github-releases depName=keycloak/keycloak
-ARG KEYCLOAK_VERSION=26.8.3
+ARG KEYCLOAK_VERSION=26.8.4
 
 # Provider versions. The ARG name must end in _VERSION: the shared Renovate
 # config picks these up through customManagers:dockerfileVersions, which keys off
 # that suffix plus the comment above each ARG.
 #
 # renovate: datasource=github-releases depName=leroyguillaume/keycloak-bcrypt extractVersion=^v(?<version>.*)$
-ARG BCRYPT_VERSION=1.8.0
+ARG BCRYPT_VERSION=1.8.1
 # renovate: datasource=github-releases depName=sventorben/keycloak-home-idp-discovery extractVersion=^v(?<version>.*)$
 ARG HOME_IDP_VERSION=26.2.2
 # renovate: datasource=github-releases depName=neteye-platform/keycloak-oidc-groups-mapper extractVersion=^v(?<version>.*)$
@@ -53,7 +53,7 @@ RUN curl -fsSL -O \
     https://github.com/neteye-platform/keycloak-login-sync-provider/releases/download/v${LOGIN_SYNC_VERSION}/keycloak-login-sync-provider-${LOGIN_SYNC_VERSION}.jar
 
 # --- Final -------------------------------------------------------------------
-FROM quay.io/keycloak/keycloak:26.8.3@sha256:d4b6ba7b426d96b94d4b47d631d6eaa435c86a4857785491522aec92c51bc222
+FROM quay.io/keycloak/keycloak:26.8.4@sha256:d6fa62cdbf02f731d58ecc23d26dc90d3696a7bd839d6452189ad19b454bb165
 
 ARG KEYCLOAK_VERSION
 ARG BCRYPT_VERSION
